@@ -15,19 +15,17 @@ import MedicinesPage from '../pages/Medicines/MedicinesPage';
 import TimelinePage from '../pages/Timeline/TimelinePage';
 import SettingsPage from '../pages/Settings/SettingsPage';
 import AnalyticsPage from '../pages/Analytics/AnalyticsPage';
+import DoctorsPage from '../pages/Doctors/DoctorsPage';
 import StubPage from '../components/common/StubPage';
-import AnalyticsPage from '../pages/Analytics/AnalyticsPage';
 
 function AppRouter() {
   return (
     <BrowserRouter>
       <Routes>
-        {/* ---------- Public routes ---------- */}
         <Route path="/" element={<LandingPage />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/register" element={<RegisterPage />} />
 
-        {/* ---------- Authenticated routes ---------- */}
         <Route element={<AppLayout />}>
           <Route path="/dashboard" element={<DashboardPage />} />
           <Route path="/assistant" element={<AssistantPage />} />
@@ -37,35 +35,30 @@ function AppRouter() {
           <Route path="/timeline" element={<TimelinePage />} />
           <Route path="/settings" element={<SettingsPage />} />
           <Route path="/analytics" element={<AnalyticsPage />} />
+          <Route path="/doctors" element={<DoctorsPage />} />
 
-          {/* Still stubs — later modules */}
-          <Route
-            path="/doctors"
-            element={<StubPage title="Doctors & Hospitals" phase="Phase 8b" />}
-          />
           <Route
             path="/appointments"
-            element={<StubPage title="Appointments" phase="Phase 8b" />}
+            element={<StubPage title="Appointments" phase="Phase 8d" />}
           />
           <Route
             path="/family"
-            element={<StubPage title="Family Health" phase="Phase 8b" />}
+            element={<StubPage title="Family Health" phase="Phase 8e" />}
           />
           <Route
             path="/voice"
-            element={<StubPage title="Voice Assistant" phase="Phase 8b" />}
+            element={<StubPage title="Voice Assistant" phase="Phase 8f" />}
           />
           <Route
             path="/help"
-            element={<StubPage title="Help & Support" phase="Phase 8b" />}
+            element={<StubPage title="Help & Support" phase="Phase 8" />}
           />
           <Route
             path="/profile"
-            element={<StubPage title="Profile" phase="Phase 8b" />}
+            element={<StubPage title="Profile" phase="Phase 8" />}
           />
         </Route>
 
-        {/* ---------- Fallback ---------- */}
         <Route path="*" element={<LandingPage />} />
       </Routes>
     </BrowserRouter>
