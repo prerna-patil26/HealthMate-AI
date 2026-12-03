@@ -14,7 +14,9 @@ import ReportsPage from '../pages/Reports/ReportsPage';
 import MedicinesPage from '../pages/Medicines/MedicinesPage';
 import TimelinePage from '../pages/Timeline/TimelinePage';
 import SettingsPage from '../pages/Settings/SettingsPage';
+import AnalyticsPage from '../pages/Analytics/AnalyticsPage';
 import StubPage from '../components/common/StubPage';
+import AnalyticsPage from '../pages/Analytics/AnalyticsPage';
 
 function AppRouter() {
   return (
@@ -25,7 +27,7 @@ function AppRouter() {
         <Route path="/login" element={<LoginPage />} />
         <Route path="/register" element={<RegisterPage />} />
 
-        {/* ---------- Authenticated routes (wrapped in AppLayout) ---------- */}
+        {/* ---------- Authenticated routes ---------- */}
         <Route element={<AppLayout />}>
           <Route path="/dashboard" element={<DashboardPage />} />
           <Route path="/assistant" element={<AssistantPage />} />
@@ -34,35 +36,32 @@ function AppRouter() {
           <Route path="/medicines" element={<MedicinesPage />} />
           <Route path="/timeline" element={<TimelinePage />} />
           <Route path="/settings" element={<SettingsPage />} />
+          <Route path="/analytics" element={<AnalyticsPage />} />
 
-          {/* Still stubs — Phase 8 */}
-          <Route
-            path="/analytics"
-            element={<StubPage title="Health Analytics" phase="Phase 8" />}
-          />
+          {/* Still stubs — later modules */}
           <Route
             path="/doctors"
-            element={<StubPage title="Doctors & Hospitals" phase="Phase 8" />}
+            element={<StubPage title="Doctors & Hospitals" phase="Phase 8b" />}
           />
           <Route
             path="/appointments"
-            element={<StubPage title="Appointments" phase="Phase 8" />}
+            element={<StubPage title="Appointments" phase="Phase 8b" />}
           />
           <Route
             path="/family"
-            element={<StubPage title="Family Health" phase="Phase 8" />}
+            element={<StubPage title="Family Health" phase="Phase 8b" />}
           />
           <Route
             path="/voice"
-            element={<StubPage title="Voice Assistant" phase="Phase 8" />}
+            element={<StubPage title="Voice Assistant" phase="Phase 8b" />}
           />
           <Route
             path="/help"
-            element={<StubPage title="Help & Support" phase="Phase 8" />}
+            element={<StubPage title="Help & Support" phase="Phase 8b" />}
           />
           <Route
             path="/profile"
-            element={<StubPage title="Profile" phase="Phase 8" />}
+            element={<StubPage title="Profile" phase="Phase 8b" />}
           />
         </Route>
 
