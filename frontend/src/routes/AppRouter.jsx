@@ -15,6 +15,7 @@ import SettingsPage from '../pages/Settings/SettingsPage';
 import AnalyticsPage from '../pages/Analytics/AnalyticsPage';
 import DoctorsPage from '../pages/Doctors/DoctorsPage';
 import AppointmentsPage from '../pages/Appointments/AppointmentsPage';
+import FamilyPage from '../pages/Family/FamilyPage';
 import StubPage from '../components/common/StubPage';
 
 function AppRouter() {
@@ -36,11 +37,8 @@ function AppRouter() {
           <Route path="/analytics" element={<AnalyticsPage />} />
           <Route path="/doctors" element={<DoctorsPage />} />
           <Route path="/appointments" element={<AppointmentsPage />} />
+          <Route path="/family" element={<FamilyPage />} />
 
-          <Route
-            path="/family"
-            element={<StubPage title="Family Health" phase="Phase 8e" />}
-          />
           <Route
             path="/voice"
             element={<StubPage title="Voice Assistant" phase="Phase 8f" />}
