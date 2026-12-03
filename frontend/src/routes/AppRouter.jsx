@@ -1,11 +1,9 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
-// Public pages
 import LandingPage from '../pages/Landing/LandingPage';
 import LoginPage from '../pages/Login/LoginPage';
 import RegisterPage from '../pages/Register/RegisterPage';
 
-// Authenticated layout + pages
 import AppLayout from '../components/layout/AppLayout';
 import DashboardPage from '../pages/Dashboard/DashboardPage';
 import AssistantPage from '../pages/Assistant/AssistantPage';
@@ -16,6 +14,7 @@ import TimelinePage from '../pages/Timeline/TimelinePage';
 import SettingsPage from '../pages/Settings/SettingsPage';
 import AnalyticsPage from '../pages/Analytics/AnalyticsPage';
 import DoctorsPage from '../pages/Doctors/DoctorsPage';
+import AppointmentsPage from '../pages/Appointments/AppointmentsPage';
 import StubPage from '../components/common/StubPage';
 
 function AppRouter() {
@@ -36,11 +35,8 @@ function AppRouter() {
           <Route path="/settings" element={<SettingsPage />} />
           <Route path="/analytics" element={<AnalyticsPage />} />
           <Route path="/doctors" element={<DoctorsPage />} />
+          <Route path="/appointments" element={<AppointmentsPage />} />
 
-          <Route
-            path="/appointments"
-            element={<StubPage title="Appointments" phase="Phase 8d" />}
-          />
           <Route
             path="/family"
             element={<StubPage title="Family Health" phase="Phase 8e" />}

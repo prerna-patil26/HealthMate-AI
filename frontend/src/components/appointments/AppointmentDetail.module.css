@@ -1,0 +1,491 @@
+.container {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* ---------- Status banner ---------- */
+
+.statusBanner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid;
+  border-radius: var(--radius-card);
+}
+
+.statusIconCircle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  flex-shrink: 0;
+}
+
+.statusText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.statusLabel {
+  font-size: var(--font-size-body);
+  font-weight: 800;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.statusMessage {
+  font-size: var(--font-size-xs);
+  margin: 0;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+/* ---------- Doctor card ---------- */
+
+.doctorCard {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+.doctorInfo {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.doctorName {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--color-navy);
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.2px;
+}
+
+.doctorSpecialty {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.doctorCity {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  margin: 2px 0 0 0;
+}
+
+.doctorCity svg {
+  flex-shrink: 0;
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sectionHeader svg {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.sectionTitle {
+  font-size: var(--font-size-body);
+  font-weight: 700;
+  color: var(--color-navy);
+  margin: 0;
+}
+
+.bigText {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-navy);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.relativeBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+.locationName {
+  font-size: var(--font-size-body);
+  font-weight: 700;
+  color: var(--color-navy);
+  margin: 0;
+}
+
+.locationAddress {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.paragraph {
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ---------- Cancelled info ---------- */
+
+.cancelledInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background: #FCE8EA;
+  border: 1px solid #F2B8BD;
+  border-left: 4px solid var(--color-danger);
+  border-radius: var(--radius-card);
+  padding: var(--space-md);
+}
+
+.cancelledInfo svg {
+  color: var(--color-danger);
+  flex-shrink: 0;
+}
+
+.cancelledInfo p {
+  font-size: var(--font-size-sm);
+  color: #8E2A33;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ---------- CTA row ---------- */
+
+.ctaRow {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.primaryCta,
+.secondaryCta,
+.dangerCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  padding: 11px 20px;
+  border-radius: var(--radius-button);
+  text-decoration: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s ease;
+  flex: 1;
+  justify-content: center;
+  min-width: 160px;
+  border: none;
+}
+
+.primaryCta {
+  background: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.primaryCta:hover {
+  background: var(--color-primary-hover);
+  text-decoration: none;
+}
+
+.secondaryCta {
+  background: transparent;
+  border: 1.5px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+.secondaryCta:hover {
+  background: var(--color-primary-light);
+  text-decoration: none;
+}
+
+.dangerCta {
+  background: transparent;
+  border: 1.5px solid var(--color-danger);
+  color: var(--color-danger);
+}
+
+.dangerCta:hover {
+  background: #FCE8EA;
+}
+
+/* ---------- Disclaimer ---------- */
+
+.disclaimer {
+  background: #FBF3E2;
+  border: 1px solid #E8D1A2;
+  border-left: 4px solid var(--color-warning);
+  border-radius: var(--radius-card);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.disclaimer p {
+  font-size: var(--font-size-sm);
+  color: #6B4708;
+  margin: 0;
+  line-height: 1.55;
+}
+
+.disclaimer strong {
+  color: #5E3A08;
+}
+
+/* ---------- Empty state ---------- */
+
+.emptyState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2xl);
+  color: var(--color-text-secondary);
+}
+
+/* ---------- Cancel dialog ---------- */
+
+.dialogBackdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(23, 50, 77, 0.50);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md);
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.dialog {
+  position: relative;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  padding: var(--space-xl);
+  max-width: 440px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-md);
+  box-shadow: 0 20px 60px rgba(23, 50, 77, 0.30);
+  animation: dialogIn 0.25s ease;
+}
+
+@keyframes dialogIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.dialogClose {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: transparent;
+  color: var(--color-text-secondary);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.dialogClose:hover {
+  background: var(--color-background);
+}
+
+.dialogIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #FCE8EA;
+  color: var(--color-danger);
+}
+
+.dialogTitle {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-navy);
+  margin: 0;
+}
+
+.dialogText {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.dialogText strong {
+  color: var(--color-navy);
+}
+
+.dialogActions {
+  display: flex;
+  gap: var(--space-sm);
+  width: 100%;
+  margin-top: var(--space-sm);
+}
+
+.dialogCancel,
+.dialogConfirm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: var(--radius-button);
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s ease;
+}
+
+.dialogCancel {
+  background: transparent;
+  border: 1.5px solid var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+.dialogCancel:hover {
+  border-color: var(--color-text-secondary);
+  color: var(--color-text);
+}
+
+.dialogConfirm {
+  background: var(--color-danger);
+  color: #FFFFFF;
+  border: none;
+}
+
+.dialogConfirm:hover {
+  background: #B02A38;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 640px) {
+  .container {
+    gap: var(--space-md);
+  }
+
+  .statusBanner {
+    padding: var(--space-md);
+  }
+
+  .doctorCard {
+    padding: var(--space-md);
+  }
+
+  .avatar {
+    width: 56px;
+    height: 56px;
+    font-size: 18px;
+  }
+
+  .doctorName {
+    font-size: 18px;
+  }
+
+  .section {
+    padding: var(--space-md);
+  }
+
+  .bigText {
+    font-size: 15px;
+  }
+
+  .ctaRow {
+    flex-direction: column;
+  }
+
+  .primaryCta,
+  .secondaryCta,
+  .dangerCta {
+    width: 100%;
+  }
+
+  .dialogActions {
+    flex-direction: column-reverse;
+  }
+
+  .dialogCancel,
+  .dialogConfirm {
+    width: 100%;
+  }
+}
